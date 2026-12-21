@@ -1,0 +1,45 @@
+{
+  "model": "Native Pre selected checkpoint",
+  "queries": 3344,
+  "tiles": 36784,
+  "bootstrap_replicates": 10000,
+  "bootstrap_unit": "query; all 11 tiles retained together",
+  "bootstrap_seed": 20261204,
+  "H0_MA3_percent": 39.25619834710744,
+  "ground50m_MA3_percent": 38.4596563723358,
+  "ground_minus_H0_MA3_pp": -0.7965419747716398,
+  "H0_mean_error_m": 15.694368689880429,
+  "ground50m_mean_error_m": 15.75139767864605,
+  "ground_minus_H0_mean_error_m": 0.05702898876561999,
+  "full_set_H0_coordinate_match": true,
+  "checkpoint_sha256": "0fb7c3c64400702c56a1f03f8b1c8d7e4d1e23c918f75682ddc54a5e8638e038",
+  "source_run_result_sha256": null,
+  "window": "normalized separable Hann window, variable even kernel widths nearest to 50 m in row/column ground spacing; same sigmoid response as H0",
+  "scale_definition": "tile_index 0-10 mapped to map_size 3.0-5.0 at 0.2 increments",
+  "overall_bootstrap_95_ci": {
+    "H0_MA3_percent": [
+      38.36450630709004,
+      40.15604610700304
+    ],
+    "ground50m_MA3_percent": [
+      37.5679643323184,
+      39.354066985645936
+    ],
+    "ground_minus_H0_MA3_pp": [
+      -0.956937799043061,
+      -0.6361461505002168
+    ],
+    "H0_mean_error_m": [
+      14.595803524800116,
+      16.835392523874386
+    ],
+    "ground50m_mean_error_m": [
+      14.642141608154379,
+      16.89209325421252
+    ],
+    "ground_minus_H0_mean_error_m": [
+      0.02088524786068553,
+      0.09502487800108854
+    ]
+  }
+}

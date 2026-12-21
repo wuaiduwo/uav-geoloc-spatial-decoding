@@ -1,0 +1,16 @@
+# Four-configuration training provenance check
+
+This table distinguishes a verified checkpoint file from a verified training run and from a verified checkpoint-selection rule. Full details and paths are in `outputs/M4_training_evidence_audit_2026-11-02/M4_training_metadata.csv`.
+
+| Configuration evaluated | Checkpoint exists / SHA256 | Training run verified | What is independently supported | Not independently verified |
+|---|---|---|---|---|
+| Native Pre | `gate_pre_stage3_full_3/net_060.pth`; `0fb7c3c64400702c56a1f03f8b1c8d7e4d1e23c918f75682ddc54a5e8638e038` | **No** | Evaluated checkpoint identity and prediction record. | Training log is 0 bytes; seed, actual updates, schedule, full optimizer settings, initialization lineage and selection rule. |
+| Difference Pre | `difference_pre_common_init_seed1_restart_20261026_1/net_060.pth`; `669b2275330e65a875dcfb642654df20f686569e1df703a6a4ec733ddc96d537` | **Yes, for Seed 1** | Config records seed 1, 60 epochs, batch 8, six workers, FP32; 60 complete epochs × 1,246 valid batches, zero skipped; code calls `optimizer.step()` in the FP32 branch, giving 74,760 successful update calls. Epoch 60 was used; no validation-best selection is recorded. | The original common-initialization path is absent; its copy hash is `cc9eafe1b32c533c327e23040886d73eb305079f912ae34802c63dd9f9caff03`, but byte identity to Native Pre’s original initialization cannot be independently established. A separate Seed-3 checkpoint exists but follows a different initialization path and is not in this 2×2 analysis. |
+| Native Post | `test_0_7/net_010.pth`; `aa8ea782a8eb61a22a9ad59370dd443b105d27ecc5d275354283220a24f08b9a` | **No** | Evaluated checkpoint identity and prediction record. | Training log is 0 bytes; seed, actual updates, run schedule, optimizer settings, initialization lineage and selection rule. `net_010` is not sufficient evidence of 10 completed epochs. |
+| Difference Post | `gate_difference_seed1_1/net_015.pth`; `0a55b13cf0ec55479b91999bc7421fa5190727a63a65dd92d6da6d7691dd849d` | **Partial** | Checkpoint identity; archived options record a Seed-1, planned 60-epoch configuration, batch 8, six workers, and a Native Pre `net_060` starting path. | Training log is 0 bytes; actual completed epochs, successful updates, complete initialization load report, and checkpoint selection rule. `net_015` does not prove 15 epochs or best/final selection. |
+
+## Pairing statements
+
+The user has confirmed that the four configurations used the same pre-trained starting weights and that the relevant training conditions were strictly paired, with stage-adapted tuning. This is recorded as user-confirmed context, not as independently reconstructed run lineage. The available records do not close every initialization path; in particular, the archived starting file for Difference Pre cannot be byte-compared to the absent Native Pre starting file. The independent evidence therefore does not support describing all four training trajectories as fully audited or using the query bootstrap as seed-level replication.
+
+The candidate appropriately avoids claiming that all four configurations were historically trained only once. It should clarify that “single seed” refers to the Difference Pre checkpoint used in this analysis, not the total number of Difference Pre runs ever performed.

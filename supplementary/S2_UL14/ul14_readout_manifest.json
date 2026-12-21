@@ -1,0 +1,94 @@
+{
+  "status": "COMPLETE_FROZEN_READOUT_EVALUATION",
+  "dataset": "UL14 SiamUAV_data validation split (val_part), four held-out campuses",
+  "checkpoint_file": "full10_epoch_060.pth",
+  "checkpoint_sha256": "91c87ce96180c23565c2b4b9f9d928b710d23b77c86d2a7cf5013669fef2fb59",
+  "protocol_sha256": "66aa5a48d5c992f6b463b2b3393e7d1d2944de62495e7f8981c69db1dec94196",
+  "split_manifest_sha256": "c9fd92f17b6d3ca421ccb5efa134296f6a7655c4b1fee89503d004fb6cb4025c",
+  "source_files_sha256": {
+    "model.py": "78cc7c324413efb62c14e958ce872eb3a3002362f8f27825e1b104e981384050",
+    "make_model.py": "d7a737a60069e896797b9395f1dbd22ed29cedc653ded9f774c7dac8adbafd7c",
+    "SSPTmodel.py": "f1e74d54045df020b61281b4c4661666a8085a070492bddd4220a9f6fff76d9e",
+    "opts.yaml": "6c570d77e04fbcb71fd2342cc4a4f2fc6107b50d70dc25cc83ee1fb60e9925f8",
+    "full10_protocol.json": "66aa5a48d5c992f6b463b2b3393e7d1d2944de62495e7f8981c69db1dec94196",
+    "split_full10.json": "c9fd92f17b6d3ca421ccb5efa134296f6a7655c4b1fee89503d004fb6cb4025c",
+    "JWD_M.py": "4a78165c0968247f99f1abba760be79ae326141e02ef6bbcaf053528c15b917a",
+    "__init__.py": "7d561cb13a5f3d12d8b9fdf5fce82e7a15ec42f3bf1361574c7310d83614513a",
+    "eval_xwp_full10_readout_transfer.py": "6416349f6f97ad5d5b83ce6464266d52f54a37594361603d6bfeeba9925dc1b9"
+  },
+  "evaluation_script_sha256_as_run": "6416349f6f97ad5d5b83ce6464266d52f54a37594361603d6bfeeba9925dc1b9",
+  "evaluation_script_sha256_local": "4448b080917300766ab9181513a68a1a9636e4ef0ea50ae69487327961613a09",
+  "prediction_csv_sha256_as_run": "fc662e09c226e8ef2f62576d5c825adb9884eb645e25f96b70899bddc727960f",
+  "source_metrics_report_sha256": "80deb875f1abfc22b5176671375451ff6d1d8a42ff8430e465a3b87fa3156519",
+  "tiles": 27972,
+  "queries": 2331,
+  "epoch": 60,
+  "device": "cuda:0",
+  "gpu_name": "NVIDIA GeForce RTX 3060",
+  "batch_size": 8,
+  "dataloader_workers": 2,
+  "torch_version": "2.0.0+cu118",
+  "readouts": {
+    "R0": "argmax of raw FP32 logits",
+    "R1": "argmax after FP32 sigmoid",
+    "H0": "FP32 sigmoid, normalized 32x32 Hanning filter, resize to 256x256, argmax",
+    "H1": "raw FP32 logits, normalized 32x32 Hanning filter, resize to 256x256, argmax"
+  },
+  "hanning_kernel_sha256_float64": "b697d3ae8a5caea8a7b17c0fd92a0981ff05d2875e76fd8b0975f4785f51dddd",
+  "metrics_percent": {
+    "R0": {
+      "tiles": 27972,
+      "rds_pct": 73.53934007138572,
+      "ma3m_pct": 13.88888888888889,
+      "ma5m_pct": 30.58058058058058,
+      "ma10m_pct": 61.47218647218647
+    },
+    "R1": {
+      "tiles": 27972,
+      "rds_pct": 72.96870581320863,
+      "ma3m_pct": 11.497211497211497,
+      "ma5m_pct": 25.99385099385099,
+      "ma10m_pct": 57.45745745745746
+    },
+    "H0": {
+      "tiles": 27972,
+      "rds_pct": 74.08042193294423,
+      "ma3m_pct": 16.895466895466896,
+      "ma5m_pct": 34.42728442728443,
+      "ma10m_pct": 63.64578864578865
+    },
+    "H1": {
+      "tiles": 27972,
+      "rds_pct": 74.02155058313791,
+      "ma3m_pct": 16.64879164879165,
+      "ma5m_pct": 34.15915915915916,
+      "ma10m_pct": 63.56713856713857
+    }
+  },
+  "historical_official_decoder": {
+    "definition": "sigmoid Hann33, as used by the archived UL14 official evaluation",
+    "prediction_csv_sha256": "69707d73e06382734cdd9adc599725c2d1b57f8557995a94b6c1337d67cc4d55",
+    "metrics_percent": {
+      "tiles": 27972,
+      "rds_pct": 74.43795009341864,
+      "ma3m_pct": 17.360217360217362,
+      "ma5m_pct": 35.34248534248534,
+      "ma10m_pct": 64.4072644072644
+    },
+    "coordinate_match_vs_paper_H0_hann32": 26.662376662376662,
+    "coordinate_matches": 7458
+  },
+  "model_state_sha256_before": "53841751b09c3e4ea5e2d89aaeb4b8f66de2a7e540afaca3d5d7c9dccf59e2d9",
+  "model_state_sha256_after": "53841751b09c3e4ea5e2d89aaeb4b8f66de2a7e540afaca3d5d7c9dccf59e2d9",
+  "checkpoint_unchanged": true,
+  "optimizer_created": false,
+  "optimizer_steps": 0,
+  "backward_calls": 0,
+  "training_performed": false,
+  "elapsed_seconds": 889.203298330307,
+  "prediction_csv_file": "ul14_epoch060_readout_predictions.csv",
+  "prediction_csv_sha256_normalized": "600d1420bc64e4062b4474ef4e059dd293bfc4fe884cf76e1e5c94e8a15fae6d",
+  "prediction_rows": 27972,
+  "normalized_queries": 2331,
+  "tiles_per_query": 12
+}

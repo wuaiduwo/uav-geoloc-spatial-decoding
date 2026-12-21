@@ -1,0 +1,65 @@
+{
+  "schema": "paper-a-ground-width-followup-v1",
+  "study": "paired fixed-ground-width Hann versus H0 readout",
+  "model": "Native Pre selected checkpoint",
+  "checkpoint_sha256": "0fb7c3c64400702c56a1f03f8b1c8d7e4d1e23c918f75682ddc54a5e8638e038",
+  "dataset": "CrossView-Van full validation set",
+  "queries": 3344,
+  "tiles": 36784,
+  "tiles_per_query": 11,
+  "cuda_device": "ATUS GPU 0 only; CUDA_VISIBLE_DEVICES=0",
+  "runtime": {
+    "torch": "1.10.1+cu113",
+    "numpy": "1.26.4",
+    "opencv": "4.9.0",
+    "dtype": "FP32",
+    "inference_mode": true,
+    "optimizer_created": false,
+    "optimizer_steps": 0,
+    "backward_calls": 0,
+    "elapsed_seconds": 3193.8914033379406,
+    "peak_allocated_bytes": 211852288,
+    "peak_reserved_bytes": 260046848
+  },
+  "h0": {
+    "activation": "FP32 sigmoid",
+    "kernel": "outer(np.hanning(34), np.hanning(34)); normalize; remove zero endpoints to 32x32",
+    "filter2d": "ddepth=-1, anchor=(-1,-1), delta=0, borderType=BORDER_DEFAULT",
+    "resize": "cv2.resize to 256x256, default INTER_LINEAR; same-size resize",
+    "selection": "row-major NumPy argmax, first maximum"
+  },
+  "ground_width": {
+    "nominal_support_m": 50.0,
+    "per_axis_spacing": "row: haversine(tl_N,tl_E,br_N,tl_E)/256; column: haversine(UAV_lat,tl_E,UAV_lat,br_E)/256",
+    "even_width_px": "max(2, 2*floor(50/spacing/2+0.5))",
+    "kernel": "normalize np.hanning(width+2)[1:-1] per axis; outer product",
+    "activation": "same FP32 sigmoid tensor as H0",
+    "ground_truth_tuning": false
+  },
+  "coordinate_mapping": {
+    "longitude": "tl_E+(br_E-tl_E)*column/256",
+    "latitude": "tl_N-(tl_N-br_N)*row/256",
+    "distance": "repository haversine implementation; Earth radius 6378.137 km",
+    "ma3_rule": "distance_m <= 3"
+  },
+  "decoder_replay": {
+    "h0_coordinate_matches": 36784,
+    "h0_coordinate_mismatches": 0,
+    "max_archived_distance_abs_difference_m": 0.0,
+    "model_state_unchanged": true,
+    "checkpoint_unchanged": true,
+    "source_files_hash_audited": 42
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20261204,
+    "unit": "query; retain all 11 tiles within sampled query",
+    "interval": "percentile 95%",
+    "scope": "query-sampling uncertainty for one checkpoint; no training-seed inference"
+  },
+  "seed_provenance": {
+    "independent_native_pre_run_verified": false,
+    "reason": "Selected checkpoint training log is empty and seed/lineage are unverified. The available seed-labeled candidate initializes from this selected checkpoint; sibling full-run directories have no available net_060 checkpoint.",
+    "training_performed_for_this_audit": false
+  }
+}

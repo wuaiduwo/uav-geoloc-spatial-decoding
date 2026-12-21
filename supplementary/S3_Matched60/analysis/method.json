@@ -1,0 +1,16 @@
+{
+  "study": "Matched 60-epoch OFF versus Difference Post comparison",
+  "dataset": "CrossView-Van",
+  "seeds": [1, 2, 3],
+  "queries": 3344,
+  "tiles_per_seed": 36784,
+  "primary_readout": "H0",
+  "shared_prediction_arms": ["OFF", "Difference Post"],
+  "shared_readout": "H0",
+  "seed_summary": "Mean and sample standard deviation across three seeds; percentages.",
+  "paired_difference_unit": "Percentage points",
+  "bootstrap": "10,000 hierarchical query/seed resamples; all 11 tiles retained within each sampled query.",
+  "multiplicity_adjustment": "None",
+  "equivalence_test": "Not performed",
+  "note": "Only the matched OFF versus Difference Post H0 evidence is included in the shareable package."
+}

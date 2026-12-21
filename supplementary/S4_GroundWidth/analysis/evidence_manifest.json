@@ -1,0 +1,98 @@
+{
+  "schema": "paper-a-followup-evidence-v1",
+  "generated": "2026-12-04",
+  "report": {
+    "path": "PAPER_A_three_recommendations_report_2026-12-04.md",
+    "bytes": 6142,
+    "sha256": "472233b5fb49c69cdd53eaba1d1357e13d9e6d90afe591b46a1fb85ae5e4fa0b"
+  },
+  "supplementary_root": "supplementary/S4_GroundWidth",
+  "files": [
+    {
+      "path": "analysis/ground_window_eval_result.json",
+      "bytes": 2756,
+      "sha256": "7c3e48cf5236f30af0ac1646fab646ec7365f20d58966c53303e2af9cadd438c"
+    },
+    {
+      "path": "analysis/native_pre_ground_width_by_scale.csv",
+      "bytes": 2533,
+      "sha256": "1792615760ab4eefe7d28ab5aeff8cc9759d3d6a0b0436497228484975d9efd2"
+    },
+    {
+      "path": "analysis/native_pre_ground_width_result.json",
+      "bytes": 1147,
+      "sha256": "d97e9a91ef323bf1a13effac88de1b685c958286d1f591cb47b0992fb27b06ef"
+    },
+    {
+      "path": "analysis/native_pre_source_hashes.json",
+      "bytes": 4185,
+      "sha256": "a9b8fe07f2e6d1226cde9ff965125b2a2f6f15058ab941294113f39bec1508f5"
+    },
+    {
+      "path": "analysis/native_pre_training_provenance.md",
+      "bytes": 3343,
+      "sha256": "e48b9326f31a81e86c2cba36e4819f955cfc6ae3fd52a8439e1edcb3a2b53e89"
+    },
+    {
+      "path": "analysis/ranking_paired_bootstrap.json",
+      "bytes": 915,
+      "sha256": "4102b6ddd80d500375a3573bc15de6ad371e6f9328a9fcd99e91a2061c506be4"
+    },
+    {
+      "path": "code/ground_window_eval.py",
+      "bytes": 22980,
+      "sha256": "5fa324a8ff4b0776631ef7ce8a93ccb3db7d539fea0bc6f180c38db09559d0c0"
+    },
+    {
+      "path": "code/recompute_ground_window_stats.py",
+      "bytes": 3840,
+      "sha256": "caaed70ee4541f6a0bd9fa2edcf0f406bc5f3872f22cfe4fc4703f11c223c610"
+    },
+    {
+      "path": "code/recompute_ranking_bootstrap.py",
+      "bytes": 2026,
+      "sha256": "663b451e663cc87f4fe014ecd29544a5b7667a3e5c2f33f837fa9144761aab5d"
+    },
+    {
+      "path": "method.json",
+      "bytes": 2636,
+      "sha256": "67aab64ed94ed7ce68757283c38a3c17ba03cbc2f21e067f82a643bd7172c647"
+    },
+    {
+      "path": "native_pre_ground_width_by_scale.csv",
+      "bytes": 2533,
+      "sha256": "1792615760ab4eefe7d28ab5aeff8cc9759d3d6a0b0436497228484975d9efd2"
+    },
+    {
+      "path": "native_pre_ground_width_predictions.csv",
+      "bytes": 11186317,
+      "sha256": "9738172b0867bdb86118de368b1a7b8eddb6f139a5a2587ea98f257f81ae2a3f"
+    },
+    {
+      "path": "native_pre_ground_width_result.json",
+      "bytes": 1497,
+      "sha256": "cbd3cc9e9c202d8d6dbe47c21519269575b1876ff0603eabfac8a67387fed61e"
+    },
+    {
+      "path": "predictions/difference_post_readout_predictions.csv",
+      "bytes": 20671059,
+      "sha256": "31505884ad62c24b3479e929236fe890f599c2ff488a694bb13a012244b45967"
+    },
+    {
+      "path": "predictions/native_pre_ground_width_predictions.csv",
+      "bytes": 11186317,
+      "sha256": "9738172b0867bdb86118de368b1a7b8eddb6f139a5a2587ea98f257f81ae2a3f"
+    },
+    {
+      "path": "predictions/native_pre_readout_predictions.csv",
+      "bytes": 20699429,
+      "sha256": "2cd77f014ba24b8ead681cc121e6ae421f4a2b63bac08b42ca52c58a7b72105b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3812,
+      "sha256": "b427b794d77307760f443140abe1f954edaf4fbd62d9cdb869b96d02264e929c"
+    }
+  ],
+  "privacy": "prediction CSVs use normalized query and tile IDs; no local/server absolute paths"
+}

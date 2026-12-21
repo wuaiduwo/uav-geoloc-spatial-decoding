@@ -1,0 +1,91 @@
+{
+  "language": "English",
+  "main_file": "main.tex",
+  "main_sha256": "01c6c0f20bca92ee44da89de9579a195c09923c3d2c7b44b432e0701778dd7fc",
+  "figure_environments": 8,
+  "table_environments": 9,
+  "display_equation_environments": 13,
+  "labels_unique": true,
+  "internal_refs_resolve": true,
+  "unresolved_refs": [],
+  "duplicate_labels": [],
+  "environments": [
+    {
+      "environment": "document",
+      "begin": 1,
+      "end": 1,
+      "balanced": true
+    },
+    {
+      "environment": "abstract",
+      "begin": 1,
+      "end": 1,
+      "balanced": true
+    },
+    {
+      "environment": "itemize",
+      "begin": 1,
+      "end": 1,
+      "balanced": true
+    },
+    {
+      "environment": "figure",
+      "begin": 8,
+      "end": 8,
+      "balanced": true
+    },
+    {
+      "environment": "equation",
+      "begin": 12,
+      "end": 12,
+      "balanced": true
+    },
+    {
+      "environment": "aligned",
+      "begin": 2,
+      "end": 2,
+      "balanced": true
+    },
+    {
+      "environment": "table",
+      "begin": 9,
+      "end": 9,
+      "balanced": true
+    },
+    {
+      "environment": "tabularx",
+      "begin": 7,
+      "end": 7,
+      "balanced": true
+    },
+    {
+      "environment": "tabular",
+      "begin": 2,
+      "end": 2,
+      "balanced": true
+    },
+    {
+      "environment": "equation*",
+      "begin": 1,
+      "end": 1,
+      "balanced": true
+    }
+  ],
+  "included_assets_exist": true,
+  "missing_assets": [],
+  "bibliography_keys_resolve": true,
+  "missing_bibliography_keys": [],
+  "empty_figure_captions": 0,
+  "compile_executed": true,
+  "compile_engine": "Tectonic (XeTeX)",
+  "compile_exit_code": 0,
+  "pdf_file": "main.pdf",
+  "pdf_sha256": "36925e0f298098c2f42db3184e5b8cd736fc2c48d452dad78e097d9f719a91a3",
+  "pdf_pages": 19,
+  "pdf_size_bytes": 12454448,
+  "visual_review": "All 19 pages rendered; tables 2, 3, 7, 8, and 9 inspected at full page scale. Compact tables centered; no clipped page content observed.",
+  "compile_note": "Tectonic reported a local Fontconfig warning and minor underfull table spacing warnings; it wrote the PDF successfully with no overfull boxes or duplicate equation anchors.",
+  "underfull_hbox_warnings": 3,
+  "overfull_boxes": 0,
+  "duplicate_hyperref_anchors": 0
+}

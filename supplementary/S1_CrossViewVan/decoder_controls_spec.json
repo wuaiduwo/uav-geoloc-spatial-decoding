@@ -1,0 +1,57 @@
+{
+  "version": "decoder-controls-offline-v1",
+  "status": "FIXED_WITHOUT_GT_TUNING",
+  "width": 32,
+  "output_shape": [
+    256,
+    256
+  ],
+  "filter": "cv2.filter2D, ddepth=-1, anchor=(-1,-1), delta=0, borderType=cv2.BORDER_DEFAULT",
+  "official_resize": "cv2.resize(filtered, (256,256)); current maps already 256x256",
+  "gaussian_sigma_px": 6.198907516597632,
+  "box_nonzero_width": 20,
+  "parameter_choice": "match Hann spatial second moment; box nearest even width, report mismatch",
+  "kernels": {
+    "H0_hann_probability": {
+      "sum": 0.9999999999999999,
+      "shape": [
+        32,
+        32
+      ],
+      "center_y": 15.5,
+      "center_x": 15.5,
+      "variance_y": 35.580312971682375,
+      "variance_x": 35.580312971682375,
+      "variance_relative_error_vs_hann": 0.0,
+      "float64_bytes_sha256": "b697d3ae8a5caea8a7b17c0fd92a0981ff05d2875e76fd8b0975f4785f51dddd"
+    },
+    "G0_gaussian_probability": {
+      "sum": 1.0,
+      "shape": [
+        32,
+        32
+      ],
+      "center_y": 15.5,
+      "center_x": 15.5,
+      "variance_y": 35.580312971682375,
+      "variance_x": 35.580312971682375,
+      "variance_relative_error_vs_hann": 0.0,
+      "float64_bytes_sha256": "164ff7dcd9dfa7e6bab3a399cc7ac896707c790105a7e734ae2bd0d474d1328d"
+    },
+    "B0_box_probability": {
+      "sum": 1.0000000000000002,
+      "shape": [
+        32,
+        32
+      ],
+      "center_y": 15.5,
+      "center_x": 15.5,
+      "variance_y": 33.24999999999999,
+      "variance_x": 33.25,
+      "variance_relative_error_vs_hann": -0.06549444839164353,
+      "float64_bytes_sha256": "152a4695f50f82583246c1ac81fef8bcdf8d4547938fa64bbd45ba07e82a29bd"
+    }
+  },
+  "GT_used_for_decoder_parameters": false,
+  "GPU_authorized_by_this_file": false
+}

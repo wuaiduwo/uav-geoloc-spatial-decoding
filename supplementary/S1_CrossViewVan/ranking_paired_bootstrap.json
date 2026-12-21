@@ -1,0 +1,38 @@
+{
+  "unit": "percentage points",
+  "queries": 3344,
+  "tiles": 36784,
+  "replicates": 10000,
+  "random_seed": 20261204,
+  "contrast": "Native Pre minus Difference Post",
+  "point": {
+    "R0": -10.365919965202261,
+    "H0": 1.079273597216181,
+    "H0_minus_R0": 11.445193562418442
+  },
+  "model_metrics_percent": {
+    "Native_Pre": {
+      "R0_MA3": 6.829056111352762,
+      "H0_MA3": 39.25619834710744
+    },
+    "Difference_Post": {
+      "R0_MA3": 17.194976076555022,
+      "H0_MA3": 38.176924749891256
+    }
+  },
+  "percentile_95_ci": {
+    "R0": [
+      -10.868856024358358,
+      -9.862983906046088
+    ],
+    "H0": [
+      0.44856459330143567,
+      1.6991083079599827
+    ],
+    "H0_minus_R0": [
+      10.692148760330562,
+      12.192801217920746
+    ]
+  },
+  "scope": "query uncertainty for one selected checkpoint per configuration; not training-seed uncertainty"
+}

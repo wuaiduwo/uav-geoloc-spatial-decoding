@@ -1,0 +1,42 @@
+{
+  "queries": 3344,
+  "tiles": 36784,
+  "bootstrap_unit": "query, retaining all 11 scales",
+  "replicates": 10000,
+  "seed": 20261204,
+  "overall_point_estimates": {
+    "H0_MA3_percent": 39.25619834710744,
+    "ground50m_MA3_percent": 38.4596563723358,
+    "ground_minus_H0_MA3_pp": -0.7965419747716399,
+    "H0_mean_error_m": 15.69436868989126,
+    "ground50m_mean_error_m": 15.751397678653762,
+    "ground_minus_H0_mean_error_m": 0.05702898876250543
+  },
+  "overall_bootstrap_95_ci": {
+    "H0_MA3_percent": [
+      38.36450630709004,
+      40.15604610700304
+    ],
+    "ground50m_MA3_percent": [
+      37.5679643323184,
+      39.354066985645936
+    ],
+    "ground_minus_H0_MA3_pp": [
+      -0.956937799043061,
+      -0.6361461505002168
+    ],
+    "H0_mean_error_m": [
+      14.59580352479967,
+      16.83539252390352
+    ],
+    "ground50m_mean_error_m": [
+      14.642141608131755,
+      16.892093254202365
+    ],
+    "ground_minus_H0_mean_error_m": [
+      0.020885247857234068,
+      0.09502487800117326
+    ]
+  },
+  "scope": "one selected Native Pre checkpoint; query-sampling uncertainty only"
+}

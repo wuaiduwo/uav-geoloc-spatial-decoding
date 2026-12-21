@@ -1,0 +1,5 @@
+"contrast","decoder","metric","metric_unit","mean_paired_seed_delta","sd_paired_seed_delta","hierarchical_query_seed_bootstrap_95ci_low","hierarchical_query_seed_bootstrap_95ci_high","bootstrap_replicates"
+"Difference Post minus Baseline","H0","RDS","percentage points","0.0019090279751641976","0.0009185595125779739","-0.0009927181482569086","0.006273961491602805","10000"
+"Difference Post minus Baseline","H0","MA_3m","percentage points","0.008155719878208364","0.0071926688534820725","-0.0018123821951573152","0.022654777439466433","10000"
+"Difference Post minus Baseline","H0","MA_5m","percentage points","0.0036247643903190387","0.008738990467766829","-0.00724952878062926","0.01812382195157315","10000"
+"Difference Post minus Baseline","H0","MA_10m","percentage points","0.002718573292739279","0.002718573292739279","0.0","0.009061910975786574","10000"

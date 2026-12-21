@@ -1,0 +1,104 @@
+[
+  {
+    "label": "xu_ungated_reference",
+    "source_sha256": "9869d10820e1739c41f6ca80ea16bcf74f57f4e9de6eeb58c77a562a53c7d7ae",
+    "normalized_file": "xu_ungated_reference.csv",
+    "normalized_sha256": "1f7410f0a0dd09a900628ac42f8b2d51b02b6b10f0990b0cfbe2f3ffc01e1a46",
+    "rows": 36784,
+    "queries": 3344,
+    "tiles_per_query": 11
+  },
+  {
+    "label": "native_pre",
+    "source_sha256": "75c922b6e2be4e8c5482475462ee2b2877fb07b39e44a7ef962081b598896754",
+    "normalized_file": "native_pre.csv",
+    "normalized_sha256": "2cd77f014ba24b8ead681cc121e6ae421f4a2b63bac08b42ca52c58a7b72105b",
+    "rows": 36784,
+    "queries": 3344,
+    "tiles_per_query": 11
+  },
+  {
+    "label": "difference_pre",
+    "source_sha256": "737f76ab5f608306e904cdd31fd7acb5682eae73d1f714adae80aa8934a5796e",
+    "normalized_file": "difference_pre.csv",
+    "normalized_sha256": "eebefd0a73a3910f40607388ea78491b50a550d7a2a863b7ee3f127e5480c5cc",
+    "rows": 36784,
+    "queries": 3344,
+    "tiles_per_query": 11
+  },
+  {
+    "label": "native_post",
+    "source_sha256": "b57f35e3dcbbda94cba5e8865861bfede67f96525cc01addf8dded4f8e4ebe79",
+    "normalized_file": "native_post.csv",
+    "normalized_sha256": "4b54c7d4481a12ac336cf995bab89a53aed47d950bcc05ee6f4bd4cbff3b5b82",
+    "rows": 36784,
+    "queries": 3344,
+    "tiles_per_query": 11
+  },
+  {
+    "label": "difference_post",
+    "source_sha256": "3488be3dd2d3972a24e134cc8a6c588d86b5ff274c3f5532bb483b26de4fdad3",
+    "normalized_file": "difference_post.csv",
+    "normalized_sha256": "31505884ad62c24b3479e929236fe890f599c2ff488a694bb13a012244b45967",
+    "rows": 36784,
+    "queries": 3344,
+    "tiles_per_query": 11
+  },
+  {
+    "label": "formal60_seed1",
+    "source_sha256": "ae9289bb638de0210c8d4dcb01e5dc8e843c566c0a950aa6d8679a136970ce46",
+    "normalized_file": "seed1_off_dpost_H0.csv",
+    "normalized_sha256": "5f907ceb5f4506275a72662bbf12e496290b2f1bf15b8782927bd9cd782e867b",
+    "rows": 73568,
+    "queries": 3344,
+    "tiles_per_query": 11,
+    "row_unit": "tile x 2 arms at H0",
+    "records_per_tile": 2,
+    "tiles": 36784,
+    "readouts": [
+      "H0"
+    ],
+    "arms": [
+      "OFF",
+      "Difference Post"
+    ]
+  },
+  {
+    "label": "formal60_seed2",
+    "source_sha256": "063dd01a4264732ffdd6d1a9331e39cbe213407f659de18c9b953b9da63e8892",
+    "normalized_file": "seed2_off_dpost_H0.csv",
+    "normalized_sha256": "2db0f6e23c6b41e34a8fd39974af60cdddc047b5431862cbb2795a924f5149a6",
+    "rows": 73568,
+    "queries": 3344,
+    "tiles_per_query": 11,
+    "row_unit": "tile x 2 arms at H0",
+    "records_per_tile": 2,
+    "tiles": 36784,
+    "readouts": [
+      "H0"
+    ],
+    "arms": [
+      "OFF",
+      "Difference Post"
+    ]
+  },
+  {
+    "label": "formal60_seed3",
+    "source_sha256": "9fc120c3634cd7f88cc68c9e4ffbd1a44cee845ede828dedd1a3627c4d27235e",
+    "normalized_file": "seed3_off_dpost_H0.csv",
+    "normalized_sha256": "99f03e802a3542ddeb337623edf9700894980b4ca9c9e43e8aece56a9dea1040",
+    "rows": 73568,
+    "queries": 3344,
+    "tiles_per_query": 11,
+    "row_unit": "tile x 2 arms at H0",
+    "records_per_tile": 2,
+    "tiles": 36784,
+    "readouts": [
+      "H0"
+    ],
+    "arms": [
+      "OFF",
+      "Difference Post"
+    ]
+  }
+]
